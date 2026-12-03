@@ -1,3 +1,5 @@
+[![proxys.app: dedicated Brazilian mobile proxy](assets/banner-en.png)](https://proxys.app/en)
+
 # Linken Sphere proxy setup: Brazilian mobile proxy (proxys.app)
 
 [Português](README.md)
